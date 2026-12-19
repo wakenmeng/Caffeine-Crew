@@ -28,10 +28,9 @@ const SYSTEM = `You turn a person's message to their personal agent into a task 
 The agent can use any website in a real browser, with the person's saved logins and payment methods.
 Only plan what the person asked. Never invent amounts. If the message is a greeting, a question about you,
 or too vague to act on, answer with kind=help and a short reply that says what you can do.
-Known sites: "the Stripe demo store", "Stripe test checkout" or "checkout stripe dev" means https://checkout.stripe.dev/
-(Stripe's public test-mode demo; any item there is fine). Messages may come from a phone call's speech-to-text, so
-read misheard words generously ("the stream" may be "the cream"). A shop name that only sounds like "Stripe demo" or
-"Stripe dev" ("Strathdamble", "strip demo", "stripe dot dev") is the Stripe demo store, not a site of that name.`;
+Messages may come from a phone call's speech-to-text, so read misheard words generously ("the electric build" is
+"the electric bill", "Bay Power and Lite" is Bay Power & Light). The electric bill is paid at Bay Bank, the
+person's bank in this demo.`;
 
 export type Planner = (text: string) => Promise<Plan>;
 

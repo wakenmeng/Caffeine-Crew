@@ -29,8 +29,8 @@ export const voiceConfig = () => ({
 export const VOICE_PROMPT =
   "You are the user's personal agent on a phone call. Replies come from the app. [caller={{system__caller_id}}] [call={{system__conversation_id}}]";
 export const VOICE_FIRST_MESSAGE = "Hi, it's your agent. What can I do for you?";
-/** Words the speech-to-text should expect (it heard "Stripe demo" as "Strathdamble" without them). */
-export const VOICE_KEYWORDS = ["Stripe", "Stripe demo", "Stripe demo store", "checkout.stripe.dev", "Bay Bank", "ParaBank", "electric bill", "Wallet"];
+/** Words the speech-to-text should expect: the demo is paying the electric bill at Bay Bank. */
+export const VOICE_KEYWORDS = ["electric bill", "electricity bill", "Bay Power & Light", "Bay Bank", "bill pay", "ParaBank", "Wallet"];
 
 const safeEq = (a: string, b: string) => {
   const x = Buffer.from(a);
